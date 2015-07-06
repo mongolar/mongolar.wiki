@@ -1,6 +1,6 @@
 # Structure
 
-This article is to review the manner in which Mongolar i setup.
+This article is to review the manner in which Mongolar is setup.
 
 ## Boot
 
