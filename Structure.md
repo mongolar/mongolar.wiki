@@ -9,13 +9,13 @@ All the configurations are in YAML format.
 ### Server
 When Mongolar boots it will attempt to load an environement variable to find the
 server configuration.  If the environment variable is not set it will default to
-/etc/mongolar
+/etc/mongolar.  
 The file name is mongolar.yaml
 
-The server config has 3 settings.
-Port - The port Mongolar should listen on
-SitesDirectory - Where configurations for sites should be located
-LogDirectory - Where all logs should be set
+The server config has 3 settings.  
+Port - The port Mongolar should listen on  
+SitesDirectory - Where configurations for sites should be located  
+LogDirectory - Where all logs should be set  
 
 ### Sites
 If the server successfully boots it will then attempt to load all the Site
