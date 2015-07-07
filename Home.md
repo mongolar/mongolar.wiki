@@ -19,5 +19,5 @@ Mongolar attempt to scale in several ways.
 2. Stateless Servers
 3. MongoDB
 4. Templating performed client side
-5. Assets (html, images, js, css) distributed across many systems
+5. Assets (html, images, js, css) distributed across network resources
 
