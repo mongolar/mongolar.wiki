@@ -1,5 +1,3 @@
-# Structure
-
 This article is to review the manner in which Mongolar is setup.
 
 ## Boot
