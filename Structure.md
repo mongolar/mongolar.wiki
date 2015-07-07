@@ -28,10 +28,48 @@ You can also add as many custom settings as you wish to retrieve any custom
 controllers you write for Mongolar.  These settings will be available for
 marshalling when needed.
 
+### Alias
+Each Site Config should an Aliases entry with at least one entry.  Aliases is a
+list of all domains that you can apply to the site.
+
+After Sites have been loaded Mongolar will create a map of aliases with a
+pointer to the site configurations.  When a request comes in, and if a domain 
+matches one in the aliases array, Mongolar will begin to process the request
+with the correct site configuration for that alias.
+
 ### Controllers Map
 
 Mongolar will also build a controller map based on the values you provide 
 in the mongolar.go file prior to compiling the program.
+
+The controller map is a map of all controllers that can return a value from
+Mongolar, based on the next value in a url after the api end point.
+
+#### Controller
+Controller is any function that will take a Request Wrapper from Mongolar
+and returns nothing.
+
+```go
+m := controller.NewMap()
+
+m["my_controller"] = MyController
+
+function MyController(w *wrapper.Wrapper){
+	w.SetPayload("my_values", "Hello")
+	w.Serve()
+	return
+}
+```
+In the above example we create a new map, and add the a new controller to "my_controller".  My Controller will return a value of hello.
+
+The above would have to be included in the mongolar.go file.
+
+With the above example you would visit my.domain.com/my_api_endpoint/my_controller, and that would return.
+
+```json
+
+{"my_values": "Hello"}
+```
 
 
 
